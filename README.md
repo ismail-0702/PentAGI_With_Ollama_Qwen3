@@ -8,7 +8,6 @@
 
 Déploiement et configuration de **PentAGI Community Edition** dans une machine virtuelle **Kali Linux**, couplé à un modèle de langage **local** de la famille **Qwen3** servi par **Ollama**. L'objectif est d'assister des tests d'intrusion (reconnaissance, analyse, recherche de vulnérabilités) **sans dépendre d'une API commerciale payante** (OpenAI, Gemini, etc.), en gardant les données de test sur la machine.
 
-> Projet réalisé à l'EMSI (Ingénierie Informatique et Réseaux, option Cybersécurité) par **Saad Makkouch, Zakariae Chagraoui, Hamza Ait Ahmed et Ismail Aitalioubihi**.
 
 > ⚠️ **Usage éthique uniquement.** Les scans et tests ne doivent être réalisés que sur des systèmes dont vous avez l'autorisation écrite de tester. Dans ce projet : une VM Metasploitable2 locale et un site d'entraînement public.
 
